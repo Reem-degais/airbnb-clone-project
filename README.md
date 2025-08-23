@@ -94,3 +94,21 @@ Security is a critical aspect of the Airbnb Clone Backend, ensuring that user da
 ### 💳 **Payment Security**  
 - **What**: Uses secure payment gateways with compliance standards (e.g., PCI DSS) and tokenization for transactions.  
 - **Why**: Ensures that financial data is handled safely, protecting both guests and hosts during payment processing.  
+
+##  **CI/CD Pipeline**
+
+### 🔄 What is CI/CD?  
+Continuous Integration (CI) and Continuous Deployment/Delivery (CD) pipelines automate the process of building, testing, and deploying the application. CI ensures that code changes are integrated frequently and tested automatically, while CD ensures that these changes are deployed reliably and consistently.  
+
+### 🚀 Why it’s Important for this Project  
+- Ensures that new features and bug fixes are tested before deployment.  
+- Reduces human error by automating build, test, and deployment processes.  
+- Speeds up development cycles and enables faster delivery of new functionality.  
+- Provides consistency across different environments (development, staging, production).  
+
+### 🛠️ Tools Used  
+- **GitHub Actions** – Automates workflows for building, testing, and deploying code.  
+- **Docker** – Provides containerized environments for consistent deployment across systems.  
+- **Celery + Redis** – Supports background task processing during deployments.  
+- **PostgreSQL** – Ensures stable and reliable database integration during deployments.  
+

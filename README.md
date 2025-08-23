@@ -58,3 +58,15 @@ The **Airbnb Clone Backend** is a scalable system designed to replicate the core
 - A **Property** can have multiple bookings and reviews.  
 - A **Booking** is linked to one user and one property, and has one payment.  
 - **Reviews** are tied to both users and properties. 
+
+##  **Feature Breakdown**
+- **User Management**  
+  Handles user registration, authentication, and profile management. This feature ensures secure access to the platform, allowing users to manage their personal information and roles as either guests or hosts.
+- **Property Management**  
+  Allows hosts to create, update, and manage property listings with details like location, price, and availability. This feature ensures properties are accurately represented and searchable by guests.
+- **Booking System**  
+  Enables guests to book properties for specific dates and manages booking statuses. It connects users to properties, ensuring smooth scheduling and availability management.
+- **Payment Processing**  
+  Handles secure payment transactions linked to bookings. This feature ensures that payments are tracked, verified, and processed efficiently, providing trust between guests and hosts.
+- **Review System**  
+  Allows guests to leave feedback and ratings for properties they stay in. This feature enhances transparency, helps future guests make informed decisions, and provides valuable input to hosts.

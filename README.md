@@ -19,7 +19,42 @@ The **Airbnb Clone Backend** is a scalable system designed to replicate the core
 - **CI/CD Pipelines**: Automates testing, integration, and deployment of code changes.  
 
 ## **Team Roles**
-- **Backend Developer:** Primarily responsible for designing and implementing API endpoints, crafting database schemas, and coding the core business logic. play a dual role—also assisting with software architecture and integration strategies when needed. 
+- **Backend Developer:** Primarily responsible for designing and implementing API endpoints, crafting database schemas, and coding the core business logic. play a dual role—also assisting with software architecture and integration strategies when needed.
 - **Database Administrator:** Focuses on architectural decisions related to database design, ensuring proper indexing, and optimizing query performance.
 - **DevOps Engineer:** Acts as the bridge between development and operations teams—implementing CI/CD pipelines, enabling automated builds, deployments, and ensuring deployment stability.
 - **QA Engineer:** Ensures that the backend meets both functional and non-functional requirements—covering correctness, security, and performance. Validates adherence to specifications, executes test strategies, and helps embed quality into the development cycle.
+
+## **Database Design**
+### **Key Entities**
+- **Users**  
+  Important Fields: `id`, `name`, `email`, `password`, `role`  
+  **Relationships**:  
+  - A user can have multiple properties (as a host).  
+  - A user can make multiple bookings (as a guest).  
+  - A user can write multiple reviews.
+- **Properties**  
+  Important Fields: `id`, `title`, `description`, `location`, `price_per_night`  
+  **Relationships**:  
+  - Each property belongs to a single user (host).  
+  - A property can have multiple bookings.  
+  - A property can have multiple reviews.
+- **Bookings**  
+  Important Fields: `id`, `user_id`, `property_id`, `start_date`, `end_date`, `status`  
+  **Relationships**:  
+  - Each booking belongs to one user (guest).  
+  - Each booking belongs to one property.
+- **Reviews**  
+  Important Fields: `id`, `user_id`, `property_id`, `rating`, `comment`  
+  **Relationships**:  
+  - Each review belongs to one user (author).  
+  - Each review belongs to one property.
+- **Payments**  
+  Important Fields: `id`, `booking_id`, `amount`, `payment_date`, `payment_status`  
+  **Relationships**:  
+  - Each payment belongs to one booking.  
+  - A booking can have one payment associated with it.
+### **Entity Relationships Overview**
+- A **User** can be a host (own properties) and a guest (make bookings).  
+- A **Property** can have multiple bookings and reviews.  
+- A **Booking** is linked to one user and one property, and has one payment.  
+- **Reviews** are tied to both users and properties. 

@@ -70,3 +70,27 @@ The **Airbnb Clone Backend** is a scalable system designed to replicate the core
   Handles secure payment transactions linked to bookings. This feature ensures that payments are tracked, verified, and processed efficiently, providing trust between guests and hosts.
 - **Review System**  
   Allows guests to leave feedback and ratings for properties they stay in. This feature enhances transparency, helps future guests make informed decisions, and provides valuable input to hosts.
+
+##  **API Security**
+
+Security is a critical aspect of the Airbnb Clone Backend, ensuring that user data, property information, and financial transactions are protected from unauthorized access and malicious activity.  
+
+### 🔑 **Authentication**  
+- **What**: Ensures that only registered users can access the system using secure login mechanisms (e.g., JWT or OAuth2).  
+- **Why**: Protects sensitive user data, prevents impersonation, and provides a secure entry point into the application.  
+
+### 🛡️ **Authorization**  
+- **What**: Controls user access to specific resources based on their roles (e.g., guest vs. host).  
+- **Why**: Prevents unauthorized users from performing restricted actions, such as modifying someone else’s property or accessing private bookings.  
+
+### 🚦 **Rate Limiting**  
+- **What**: Restricts the number of requests a client can make in a given time frame.  
+- **Why**: Protects against abuse, brute force login attempts, and denial-of-service (DoS) attacks, ensuring system stability.  
+
+### 🔒 **Data Encryption**  
+- **What**: Secures sensitive data in transit using HTTPS (TLS/SSL) and encrypts critical information (e.g., passwords, payment details) at rest.  
+- **Why**: Prevents eavesdropping, data leaks, and exposure of private information.  
+
+### 💳 **Payment Security**  
+- **What**: Uses secure payment gateways with compliance standards (e.g., PCI DSS) and tokenization for transactions.  
+- **Why**: Ensures that financial data is handled safely, protecting both guests and hosts during payment processing.  

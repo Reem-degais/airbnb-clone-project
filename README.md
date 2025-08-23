@@ -19,7 +19,7 @@ The **Airbnb Clone Backend** is a scalable system designed to replicate the core
 - CI/CD Pipelines.
 
 ## **Team Roles**
-- ** Backend Developer:** Primarily responsible for designing and implementing API endpoints, crafting database schemas, and coding the core business logic. play a dual role—also assisting with software architecture and integration strategies when needed. 
-- ** Database Administrator:** Focuses on architectural decisions related to database design, ensuring proper indexing, and optimizing query performance.
-- ** DevOps Engineer:** Acts as the bridge between development and operations teams—implementing CI/CD pipelines, enabling automated builds, deployments, and ensuring deployment stability.
+- **Backend Developer:** Primarily responsible for designing and implementing API endpoints, crafting database schemas, and coding the core business logic. play a dual role—also assisting with software architecture and integration strategies when needed. 
+- **Database Administrator:** Focuses on architectural decisions related to database design, ensuring proper indexing, and optimizing query performance.
+- **DevOps Engineer:** Acts as the bridge between development and operations teams—implementing CI/CD pipelines, enabling automated builds, deployments, and ensuring deployment stability.
 - **QA Engineer:** Ensures that the backend meets both functional and non-functional requirements—covering correctness, security, and performance. Validates adherence to specifications, executes test strategies, and helps embed quality into the development cycle.

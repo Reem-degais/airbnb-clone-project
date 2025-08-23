@@ -17,6 +17,26 @@ The **Airbnb Clone Backend** is a scalable system designed to replicate the core
 - Redis.
 - Docker.
 - CI/CD Pipelines.
+# airbnb-clone-project
+## **Project Overview**  
+The **Airbnb Clone Backend** is a scalable system designed to replicate the core functionality of Airbnb. It manages **User Management, property Management, booking System, Review System, Data Optimization, and payment Processing**, ensuring a smooth and reliable experience for both hosts and guests.  
+
+## **Key Focus Areas**  
+- **Backend Systems** – building a strong application foundation  
+- **Database Design** – structuring data for efficiency and scalability  
+- **API Development** – enabling seamless communication between client and server  
+- **Application Security** – ensuring safe and secure user interactions
+
+## **Technology Stack**
+
+- **Django**: A high-level Python web framework used to build the RESTful API.  
+- **Django REST Framework (DRF)**: Provides powerful tools for creating and managing RESTful APIs.  
+- **PostgreSQL**: A robust relational database for reliable data storage and management.  
+- **GraphQL**: Enables flexible and efficient querying of data.  
+- **Celery**: Handles asynchronous tasks such as sending notifications or processing payments.  
+- **Redis**: Used for caching, message brokering, and session management.  
+- **Docker**: A containerization platform that ensures consistent development and deployment environments.  
+- **CI/CD Pipelines**: Automates testing, integration, and deployment of code changes.  
 
 ## **Team Roles**
 - **Backend Developer:** Primarily responsible for designing and implementing API endpoints, crafting database schemas, and coding the core business logic. play a dual role—also assisting with software architecture and integration strategies when needed. 
